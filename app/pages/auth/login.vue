@@ -41,7 +41,6 @@ const handleSubmit = async () => {
     try {
         await authStore.login(form.value)
         await authStore.fetchUser()
-        console.log(authStore.loggedIn)
         await navigateTo(auth.homeUrl)
     } catch {
         //
